@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Activity, ArrowDownRight, ArrowUpRight, BriefcaseBusiness, Building2, CalendarDays, Check, ChevronDown, CircleHelp, Command, CreditCard, FolderKanban, LayoutDashboard, Menu, Plus, Search, Settings2, Users, X } from "lucide-react";
+import { Activity, ArrowUpRight, BriefcaseBusiness, Check, ChevronDown, CircleHelp, CreditCard, FolderKanban, LayoutDashboard, Menu, Plus, Search, Settings2, Users, X } from "lucide-react";
 import { db, type Client, type Lead, type LeadStage, type Project } from "./db";
 
 type Page = "Overview" | "Leads" | "Clients" | "Projects";
